@@ -8,6 +8,7 @@ mod_package : .india_tirupati_hyd
 
 	category[]: "map"
 
+	icon: "mod_icon.jpg"
 	description_file: "mod_description.txt"
 }
 }

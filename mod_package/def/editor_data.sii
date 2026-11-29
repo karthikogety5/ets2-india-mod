@@ -1,0 +1,18 @@
+SiiNunit
+{
+editor_data : .edit_data
+{
+	autosave_interval: 15
+	autosave_notify_interval: 10
+	start_map: "india"
+
+	# 1:19 scale background map configuration for Tirupati -> Hyderabad
+	# Place your background map material at /material/editor/india_bg.mat
+	# map_import_offset: (0, 0, 0)
+	bcg_map_name[]: "/material/editor/india_bg.mat"
+	bcg_size_x[]: 25000
+	bcg_size_y[]: 30000
+	bcg_offset_x[]: 0
+	bcg_offset_y[]: 0
+}
+}
