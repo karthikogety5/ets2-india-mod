@@ -1,0 +1,8 @@
+SiiNunit
+{
+company_def : .mahaboobnagar
+{
+	city: mahaboobnagar
+	prefab: d_bus_stn
+}
+}

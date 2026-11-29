@@ -1,0 +1,7 @@
+SiiNunit
+{
+cargo_def : .passengers_ac
+{
+	cargo: "cargo.passengers_ac"
+}
+}

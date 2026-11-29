@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="320" viewBox="0 0 1024 320">
+  <rect width="1024" height="320" rx="12" fill="#0F2C59" />
+  <rect x="12" y="12" width="1000" height="296" rx="8" fill="none" stroke="#F59E0B" stroke-width="6" />
+  <rect x="12" y="12" width="1000" height="72" fill="#B91C1C" />
+  <text x="512" y="60" font-family="Arial, sans-serif" font-weight="bold" font-size="36" text-anchor="middle" fill="#FFFFFF">APSRTC / TSRTC CENTRAL BUS STAND</text>
+  <text x="512" y="168" font-family="Arial, sans-serif" font-weight="bold" font-size="52" text-anchor="middle" fill="#FFFFFF">GARUDA PLUS  •  VOLVO AC</text>
+  <text x="512" y="242" font-family="Arial, sans-serif" font-weight="bold" font-size="32" text-anchor="middle" fill="#FDE047">TIRUPATI  •  KADAPA  •  TADIPATRI  •  KURNOOL  •  HYDERABAD</text>
+</svg>

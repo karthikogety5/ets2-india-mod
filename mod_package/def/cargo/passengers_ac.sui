@@ -1,0 +1,12 @@
+cargo_data : cargo.passengers_ac
+{
+	name: "@@passengers_ac@@"
+	fragility: 0.9
+	group[]: containers
+	volume: 1
+	mass: 3600
+	unit_reward_per_km: 18.0
+	unit_load_time: 150
+	body_types[]: curtainside
+	body_types[]: dryvan
+}

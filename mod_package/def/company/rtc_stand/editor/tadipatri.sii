@@ -1,0 +1,8 @@
+SiiNunit
+{
+company_def : .tadipatri
+{
+	city: tadipatri
+	prefab: d_bus_stn
+}
+}

@@ -2,6 +2,8 @@ SiiNunit
 {
 @include "city/tirupati.sui"
 @include "city/kadapa.sui"
+@include "city/tadipatri.sui"
 @include "city/kurnool.sui"
+@include "city/mahaboobnagar.sui"
 @include "city/hyderabad.sui"
 }

@@ -11,14 +11,23 @@ localization_db : .localization
 	key[]: "kadapa"
 	val[]: "Kadapa"
 
+	key[]: "tadipatri"
+	val[]: "Tadipatri"
+
 	key[]: "kurnool"
 	val[]: "Kurnool"
+
+	key[]: "mahaboobnagar"
+	val[]: "Mahaboobnagar"
 
 	key[]: "hyderabad"
 	val[]: "Hyderabad"
 
 	key[]: "passengers"
-	val[]: "Bus Passengers"
+	val[]: "RTC Express Passengers"
+
+	key[]: "passengers_ac"
+	val[]: "Volvo AC Garuda Passengers"
 
 	key[]: "volvo_b11r_chassis_6x2"
 	val[]: "Volvo B11R 6x2 Multi-Axle (14.5m)"

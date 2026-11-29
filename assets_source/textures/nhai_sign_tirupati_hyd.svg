@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="512" viewBox="0 0 1024 512">
+  <rect width="1024" height="512" rx="18" fill="#006A4E" />
+  <rect x="14" y="14" width="996" height="484" rx="12" fill="none" stroke="#FFFFFF" stroke-width="8" />
+
+  <!-- NH44 & NH40 Shields -->
+  <rect x="44" y="42" width="130" height="64" rx="10" fill="#FFCC00" stroke="#111111" stroke-width="4" />
+  <text x="109" y="84" font-family="Arial, sans-serif" font-weight="bold" font-size="34" text-anchor="middle" fill="#111111">NH 44</text>
+
+  <rect x="194" y="42" width="130" height="64" rx="10" fill="#FFFFFF" stroke="#111111" stroke-width="4" />
+  <text x="259" y="84" font-family="Arial, sans-serif" font-weight="bold" font-size="34" text-anchor="middle" fill="#111111">NH 40</text>
+
+  <!-- Destinations (Telugu + English + Distance) -->
+  <text x="52" y="180" font-family="Arial, sans-serif" font-weight="bold" font-size="44" fill="#FFFFFF">తాడిపత్రి  Tadipatri</text>
+  <text x="955" y="180" font-family="Arial, sans-serif" font-weight="bold" font-size="44" text-anchor="end" fill="#FFCC00">72 km</text>
+
+  <text x="52" y="275" font-family="Arial, sans-serif" font-weight="bold" font-size="44" fill="#FFFFFF">కర్నూలు  Kurnool</text>
+  <text x="955" y="275" font-family="Arial, sans-serif" font-weight="bold" font-size="44" text-anchor="end" fill="#FFCC00">185 km</text>
+
+  <text x="52" y="370" font-family="Arial, sans-serif" font-weight="bold" font-size="48" fill="#FFFFFF">హైదరాబాద్  Hyderabad</text>
+  <text x="955" y="370" font-family="Arial, sans-serif" font-weight="bold" font-size="48" text-anchor="end" fill="#FFCC00">395 km</text>
+
+  <!-- Straight Ahead Arrow -->
+  <path d="M512 405 L546 445 L524 445 L524 478 L500 478 L500 445 L478 445 Z" fill="#FFFFFF" />
+</svg>

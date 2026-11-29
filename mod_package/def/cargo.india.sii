@@ -1,4 +1,5 @@
 SiiNunit
 {
 @include "cargo/passengers.sui"
+@include "cargo/passengers_ac.sui"
 }

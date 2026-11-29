@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2048" height="1024" viewBox="0 0 2048 1024">
+  <!-- Base Crisp White Coach Body -->
+  <rect width="2048" height="1024" fill="#F8FAFC" />
+
+  <!-- Upper Window Mask Band -->
+  <rect x="0" y="140" width="2048" height="280" fill="#18202B" />
+
+  <!-- TSRTC Emerald Green & Gold Swooshes -->
+  <path d="M0 535 Q620 465 1360 555 T2048 485 L2048 700 L0 700 Z" fill="#0A6836" />
+  <path d="M0 640 Q640 575 1380 650 T2048 585 L2048 655 Q1380 710 640 635 T0 700 Z" fill="#EAB308" />
+
+  <!-- Lower Skirt Trim -->
+  <rect x="0" y="840" width="2048" height="184" fill="#0F172A" />
+
+  <!-- Branding Text Zone -->
+  <text x="1024" y="510" font-family="Arial, sans-serif" font-weight="bold" font-size="68" text-anchor="middle" fill="#0A6836">TSRTC  GARUDA PLUS</text>
+  <text x="1024" y="615" font-family="Arial, sans-serif" font-weight="bold" font-size="38" text-anchor="middle" fill="#FFFFFF">VOLVO B11R  •  HYDERABAD - TIRUPATI</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2048" height="1024" viewBox="0 0 2048 1024">
+  <!-- Base White Coach Body -->
+  <rect width="2048" height="1024" fill="#F4F6F9" />
+
+  <!-- Upper Window Mask Band -->
+  <rect x="0" y="140" width="2048" height="280" fill="#18202B" />
+
+  <!-- APSRTC Garuda Plus Blue & Saffron Swooshes -->
+  <path d="M0 540 Q600 470 1350 560 T2048 490 L2048 700 L0 700 Z" fill="#0B4F9C" />
+  <path d="M0 640 Q650 570 1400 650 T2048 590 L2048 665 Q1400 715 650 635 T0 705 Z" fill="#F97316" />
+
+  <!-- Lower Skirt Trim -->
+  <rect x="0" y="840" width="2048" height="184" fill="#1E293B" />
+
+  <!-- Branding Text Zone -->
+  <text x="1024" y="510" font-family="Arial, sans-serif" font-weight="bold" font-size="68" text-anchor="middle" fill="#0B4F9C">APSRTC  GARUDA PLUS</text>
+  <text x="1024" y="615" font-family="Arial, sans-serif" font-weight="bold" font-size="38" text-anchor="middle" fill="#FFFFFF">VOLVO B11R  •  MULTI-AXLE AC</text>
+</svg>
