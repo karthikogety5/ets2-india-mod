@@ -1,0 +1,19 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.bak
+*.tmp
+
+# Built mod archives
+*.scs
+*.zip
+
+# Extracted base game files (never commit copyrighted SCS base assets)
+extracted/
+base/
+def_extracted/
+
+# Blender backups
+*.blend1
+*.blend2

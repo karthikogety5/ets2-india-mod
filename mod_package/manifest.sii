@@ -1,0 +1,13 @@
+SiiNunit
+{
+mod_package : .india_tirupati_hyd
+{
+	package_version: "0.1.0"
+	display_name: "India Map: Tirupati - Hyderabad (WIP)"
+	author: "Custom Mod"
+
+	category[]: "map"
+
+	description_file: "mod_description.txt"
+}
+}

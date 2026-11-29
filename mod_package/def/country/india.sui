@@ -1,0 +1,29 @@
+country_data : country.data.india
+{
+	country_id: 201
+
+	name: "India"
+	name_localized: "@@india@@"
+	country_code: "IND"
+
+	pos: (0, 0, 0)
+
+	fuel_price: 1.05
+
+	lights_mandatory: false
+	imperial_units: false
+	driving_tired_offence: true
+
+	# India drives on the left side of the road
+	leftside_traffic: true
+
+	# Indian Standard Time (UTC +5:30 = 330 minutes)
+	time_zone: 330
+	time_zone_name: "IST"
+
+	mass_limit_per_axle_count[]: 18500
+	mass_limit_per_axle_count[]: 28000
+	mass_limit_per_axle_count[]: 36000
+	mass_limit_per_axle_count[]: 42000
+	mass_limit_per_axle_count[]: 49000
+}

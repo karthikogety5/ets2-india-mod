@@ -1,0 +1,77 @@
+SiiNunit
+{
+license_plate_data : .lp.car
+{
+	type: car
+
+	templates[]: "AP03 00 1111"
+	templates[]: "AP04 00 1111"
+	templates[]: "AP21 00 1111"
+	templates[]: "TS07 00 1111"
+	templates[]: "TS09 00 1111"
+
+	def0[]: "A"
+	def0[]: "B"
+	def0[]: "C"
+	def0[]: "D"
+	def0[]: "E"
+	def0[]: "F"
+	def0[]: "G"
+	def0[]: "H"
+	def0[]: "J"
+	def0[]: "K"
+	def0[]: "L"
+	def0[]: "M"
+	def0[]: "N"
+	def0[]: "P"
+	def0[]: "R"
+	def0[]: "S"
+	def0[]: "T"
+	def0[]: "U"
+	def0[]: "V"
+	def0[]: "W"
+	def0[]: "X"
+	def0[]: "Y"
+	def0[]: "Z"
+
+	def1[]: "0"
+	def1[]: "1"
+	def1[]: "2"
+	def1[]: "3"
+	def1[]: "4"
+	def1[]: "5"
+	def1[]: "6"
+	def1[]: "7"
+	def1[]: "8"
+	def1[]: "9"
+}
+
+license_plate_data : .lp.truck
+{
+	type: truck
+
+	templates[]: "AP03 00 1111"
+	templates[]: "AP04 00 1111"
+	templates[]: "AP21 00 1111"
+	templates[]: "TS08 00 1111"
+	templates[]: "TS09 00 1111"
+
+	def0[]: "T"
+	def0[]: "U"
+	def0[]: "V"
+	def0[]: "W"
+	def0[]: "X"
+	def0[]: "Y"
+
+	def1[]: "0"
+	def1[]: "1"
+	def1[]: "2"
+	def1[]: "3"
+	def1[]: "4"
+	def1[]: "5"
+	def1[]: "6"
+	def1[]: "7"
+	def1[]: "8"
+	def1[]: "9"
+}
+}

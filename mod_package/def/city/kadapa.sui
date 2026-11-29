@@ -1,0 +1,27 @@
+city_data : city.kadapa
+{
+	city_name: "Kadapa"
+	city_name_localized: "@@kadapa@@"
+	country: india
+
+	map_x_offsets[]: 0
+	map_x_offsets[]: 0
+	map_x_offsets[]: 0
+	map_x_offsets[]: -10
+	map_x_offsets[]: 0
+	map_x_offsets[]: 0
+	map_x_offsets[]: -10
+	map_x_offsets[]: -10
+
+	map_y_offsets[]: 0
+	map_y_offsets[]: 0
+	map_y_offsets[]: 25
+	map_y_offsets[]: -28
+	map_y_offsets[]: 0
+	map_y_offsets[]: 0
+	map_y_offsets[]: -20
+	map_y_offsets[]: -15
+
+	vehicle_brands[]: "volvo"
+	vehicle_brands[]: "scania"
+}

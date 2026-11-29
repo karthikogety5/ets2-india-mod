@@ -1,0 +1,8 @@
+Standalone India Map Mod for Euro Truck Simulator 2.
+Route: Tirupati -> Kadapa -> Kurnool -> Hyderabad (NH40 / NH44).
+
+Features:
+- Left-hand traffic (India)
+- IST (+05:30) timezone
+- Authentic AP & TS license plates
+- Standalone map module (no paid DLCs required)
