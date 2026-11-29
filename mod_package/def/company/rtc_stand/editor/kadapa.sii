@@ -1,0 +1,8 @@
+SiiNunit
+{
+company_def : .kadapa
+{
+	city: kadapa
+	prefab: d_bus_stn
+}
+}

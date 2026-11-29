@@ -1,0 +1,19 @@
+SiiNunit
+{
+# Country-specific AI traffic spawn frequencies for India.
+# Add custom Indian AI vehicle units here as their 3D models are created
+# in /def/vehicle/ai/ to avoid dangling pointer errors on startup.
+#
+# Example:
+# country_traffic_info : .country.info.traffic.apsrtc_garuda
+# {
+# 	object: traffic.apsrtc_garuda
+# 	spawn_frequency: 0.65
+# }
+#
+# country_traffic_info : .country.info.traffic.auto_rickshaw
+# {
+# 	object: traffic.auto_rickshaw
+# 	spawn_frequency: 1.5
+# }
+}

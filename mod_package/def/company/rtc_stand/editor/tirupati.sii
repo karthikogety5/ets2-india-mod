@@ -1,0 +1,8 @@
+SiiNunit
+{
+company_def : .tirupati
+{
+	city: tirupati
+	prefab: d_bus_stn
+}
+}

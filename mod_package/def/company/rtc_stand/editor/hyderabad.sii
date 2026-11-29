@@ -1,0 +1,8 @@
+SiiNunit
+{
+company_def : .hyderabad
+{
+	city: hyderabad
+	prefab: d_bus_stn
+}
+}

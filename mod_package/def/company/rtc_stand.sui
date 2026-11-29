@@ -1,0 +1,6 @@
+company_permanent : company.permanent.rtc_stand
+{
+	name: "RTC Bus Stand"
+	sort_name: "rtc bus stand"
+	trailer_look: default
+}

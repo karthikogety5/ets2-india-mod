@@ -1,0 +1,8 @@
+SiiNunit
+{
+company_def : .kurnool
+{
+	city: kurnool
+	prefab: d_bus_stn
+}
+}
