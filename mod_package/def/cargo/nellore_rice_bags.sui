@@ -1,0 +1,12 @@
+cargo_data : cargo.nellore_rice_bags
+{
+	name: "@@nellore_rice_bags@@"
+	fragility: 0.35
+	group[]: containers
+	volume: 1
+	mass: 20000
+	unit_reward_per_km: 10.5
+	unit_load_time: 150
+	body_types[]: curtainside
+	body_types[]: dryvan
+}

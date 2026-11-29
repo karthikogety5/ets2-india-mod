@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="1024" viewBox="0 0 512 1024">
+  <!-- NHAI Yellow Top + White Body Milestone -->
+  <rect width="512" height="1024" fill="#F8FAFC" />
+  <path d="M0 240 Q256 40 512 240 L512 360 L0 360 Z" fill="#FACC15" />
+  <rect x="0" y="340" width="512" height="16" fill="#111111" />
+
+  <text x="256" y="290" font-family="Arial, sans-serif" font-weight="bold" font-size="64" text-anchor="middle" fill="#111111">NH 40</text>
+  <text x="256" y="500" font-family="Arial, sans-serif" font-weight="bold" font-size="52" text-anchor="middle" fill="#111111">TADIPATRI</text>
+  <text x="256" y="585" font-family="Arial, sans-serif" font-weight="bold" font-size="72" text-anchor="middle" fill="#111111">72</text>
+
+  <line x1="50" y1="645" x2="462" y2="645" stroke="#111111" stroke-width="6" />
+
+  <text x="256" y="750" font-family="Arial, sans-serif" font-weight="bold" font-size="52" text-anchor="middle" fill="#111111">HYDERABAD</text>
+  <text x="256" y="845" font-family="Arial, sans-serif" font-weight="bold" font-size="72" text-anchor="middle" fill="#111111">395</text>
+</svg>

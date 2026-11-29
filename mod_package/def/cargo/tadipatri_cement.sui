@@ -1,0 +1,12 @@
+cargo_data : cargo.tadipatri_cement
+{
+	name: "@@tadipatri_cement@@"
+	fragility: 0.2
+	group[]: construction
+	volume: 1
+	mass: 24000
+	unit_reward_per_km: 11.8
+	unit_load_time: 180
+	body_types[]: curtainside
+	body_types[]: flatbed
+}

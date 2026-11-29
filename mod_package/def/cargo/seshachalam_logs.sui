@@ -1,0 +1,12 @@
+cargo_data : cargo.seshachalam_logs
+{
+	name: "@@seshachalam_logs@@"
+	fragility: 0.25
+	group[]: construction
+	volume: 1
+	mass: 22000
+	unit_reward_per_km: 14.5
+	unit_load_time: 180
+	body_types[]: flatbed
+	body_types[]: log_trailer
+}

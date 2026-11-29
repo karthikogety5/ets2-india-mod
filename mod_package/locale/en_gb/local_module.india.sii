@@ -29,6 +29,18 @@ localization_db : .localization
 	key[]: "passengers_ac"
 	val[]: "Volvo AC Garuda Passengers"
 
+	key[]: "seshachalam_logs"
+	val[]: "Seshachalam Timber Logs"
+
+	key[]: "tadipatri_cement"
+	val[]: "Tadipatri Cement Bags"
+
+	key[]: "rayalaseema_granite"
+	val[]: "Rayalaseema Granite Slabs"
+
+	key[]: "nellore_rice_bags"
+	val[]: "Paddy & Rice Bags"
+
 	key[]: "volvo_b11r_chassis_6x2"
 	val[]: "Volvo B11R 6x2 Multi-Axle (14.5m)"
 

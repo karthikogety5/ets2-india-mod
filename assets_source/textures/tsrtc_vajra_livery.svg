@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2048" height="1024" viewBox="0 0 2048 1024">
+  <rect width="2048" height="1024" fill="#F8FAFC" />
+  <rect x="0" y="140" width="2048" height="280" fill="#18202B" />
+  <path d="M0 540 Q600 475 1340 555 T2048 495 L2048 710 L0 710 Z" fill="#0D9488" />
+  <path d="M0 645 Q620 585 1360 655 T2048 595 L2048 655 Q1360 705 620 635 T0 695 Z" fill="#0F172A" />
+  <rect x="0" y="840" width="2048" height="184" fill="#0F172A" />
+  <text x="1024" y="510" font-family="Arial, sans-serif" font-weight="bold" font-size="68" text-anchor="middle" fill="#0D9488">TSRTC  VAJRA AC</text>
+  <text x="1024" y="615" font-family="Arial, sans-serif" font-weight="bold" font-size="38" text-anchor="middle" fill="#FFFFFF">MINI / COACH AC  •  HYDERABAD</text>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2048" height="1024" viewBox="0 0 2048 1024">
+  <rect width="2048" height="1024" fill="#EA580C" />
+  <rect x="0" y="140" width="2048" height="280" fill="#18202B" />
+  <path d="M0 540 Q620 480 1350 560 T2048 500 L2048 730 L0 730 Z" fill="#E2E8F0" />
+  <path d="M0 645 Q640 585 1380 655 T2048 600 L2048 665 Q1380 715 640 645 T0 705 Z" fill="#9A3412" />
+  <rect x="0" y="840" width="2048" height="184" fill="#1E293B" />
+  <text x="1024" y="510" font-family="Arial, sans-serif" font-weight="bold" font-size="68" text-anchor="middle" fill="#FFFFFF">APSRTC  AMARAVATI</text>
+  <text x="1024" y="615" font-family="Arial, sans-serif" font-weight="bold" font-size="38" text-anchor="middle" fill="#9A3412">VOLVO 9400 XL  •  TIRUPATI - HYDERABAD</text>
+</svg>

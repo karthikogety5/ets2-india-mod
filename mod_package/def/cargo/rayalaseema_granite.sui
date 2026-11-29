@@ -1,0 +1,12 @@
+cargo_data : cargo.rayalaseema_granite
+{
+	name: "@@rayalaseema_granite@@"
+	fragility: 0.4
+	group[]: construction
+	volume: 1
+	mass: 26000
+	unit_reward_per_km: 13.2
+	unit_load_time: 210
+	body_types[]: flatbed
+	body_types[]: lowbed
+}

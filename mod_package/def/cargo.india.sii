@@ -2,4 +2,8 @@ SiiNunit
 {
 @include "cargo/passengers.sui"
 @include "cargo/passengers_ac.sui"
+@include "cargo/seshachalam_logs.sui"
+@include "cargo/tadipatri_cement.sui"
+@include "cargo/rayalaseema_granite.sui"
+@include "cargo/nellore_rice_bags.sui"
 }
