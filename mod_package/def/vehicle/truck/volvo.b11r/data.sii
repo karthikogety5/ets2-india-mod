@@ -1,0 +1,13 @@
+SiiNunit
+{
+accessory_truck_data : vehicle.volvo.b11r
+{
+	info[]: "Volvo"
+	info[]: "B11R 9400 XL (14.5m)"
+
+	fallback[]: "chassis|6x2.volvo.b11r.chassis"
+	fallback[]: "engine|d11c410.volvo.b11r.engine"
+	fallback[]: "transmission|ishift12.volvo.b11r.transmission"
+	fallback[]: "paint_job|apsrtc_garuda.volvo.b11r.paint_job"
+}
+}

@@ -1,0 +1,16 @@
+SiiNunit
+{
+accessory_paint_job_data : apsrtc_amaravati.volvo.b11r.paint_job
+{
+	name: "@@pj_apsrtc_amaravati@@"
+	price: 2500
+	unlock: 0
+	icon: "paint_apsrtc_amaravati"
+
+	airbrush: true
+	base_color: (0.92, 0.35, 0.05)
+	paint_job_mask: "/vehicle/truck/upgrade/paintjob/volvo_b11r/apsrtc_amaravati.tobj"
+
+	stock: true
+}
+}

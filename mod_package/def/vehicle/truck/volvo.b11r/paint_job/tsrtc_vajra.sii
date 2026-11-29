@@ -1,0 +1,16 @@
+SiiNunit
+{
+accessory_paint_job_data : tsrtc_vajra.volvo.b11r.paint_job
+{
+	name: "@@pj_tsrtc_vajra@@"
+	price: 2500
+	unlock: 0
+	icon: "paint_tsrtc_vajra"
+
+	airbrush: true
+	base_color: (0.05, 0.55, 0.62)
+	paint_job_mask: "/vehicle/truck/upgrade/paintjob/volvo_b11r/tsrtc_vajra.tobj"
+
+	stock: true
+}
+}

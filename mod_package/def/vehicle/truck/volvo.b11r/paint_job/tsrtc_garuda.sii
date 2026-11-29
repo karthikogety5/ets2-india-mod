@@ -1,0 +1,16 @@
+SiiNunit
+{
+accessory_paint_job_data : tsrtc_garuda.volvo.b11r.paint_job
+{
+	name: "@@pj_tsrtc_garuda@@"
+	price: 2500
+	unlock: 0
+	icon: "paint_tsrtc_garuda"
+
+	airbrush: true
+	base_color: (0.04, 0.42, 0.18)
+	paint_job_mask: "/vehicle/truck/upgrade/paintjob/volvo_b11r/tsrtc_garuda.tobj"
+
+	stock: true
+}
+}

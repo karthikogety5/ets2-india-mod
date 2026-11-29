@@ -19,5 +19,20 @@ localization_db : .localization
 
 	key[]: "passengers"
 	val[]: "Bus Passengers"
+
+	key[]: "volvo_b11r_chassis_6x2"
+	val[]: "Volvo B11R 6x2 Multi-Axle (14.5m)"
+
+	key[]: "pj_apsrtc_garuda"
+	val[]: "APSRTC Garuda Plus"
+
+	key[]: "pj_apsrtc_amaravati"
+	val[]: "APSRTC Amaravati"
+
+	key[]: "pj_tsrtc_garuda"
+	val[]: "TSRTC Garuda Plus"
+
+	key[]: "pj_tsrtc_vajra"
+	val[]: "TSRTC Vajra AC"
 }
 }

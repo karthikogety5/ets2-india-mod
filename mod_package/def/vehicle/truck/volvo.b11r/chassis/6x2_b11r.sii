@@ -1,0 +1,44 @@
+SiiNunit
+{
+accessory_chassis_data : 6x2.volvo.b11r.chassis
+{
+	name: "@@volvo_b11r_chassis_6x2@@"
+	price: 42000
+	unlock: 0
+	info[]: "6x2 Multi-Axle (Steerable Tag)"
+	info[]: "14.5m Coach Chassis"
+	icon: "chassis_volvo_b11r"
+
+	model: "/vehicle/truck/volvo_b11r/truck.pmd"
+	collision: "/vehicle/truck/volvo_b11r/truck.pmc"
+	variant: chs_6x2
+	look: default
+
+	extended_shadow_texture: "/vehicle/truck/volvo_b11r/shadow.tobj"
+	extended_shadow_intensity: 1.0
+	extended_shadow_size: 4.5
+
+	ui_shadow: "/vehicle/truck/volvo_b11r/ui_shadow_6x2.pmd"
+
+	tank_size: 600
+	air_tank_pressure: 8.5
+
+	nominal_voltage: 24
+
+	residual_travel[]: 0.12
+	residual_travel[]: 0.12
+	residual_travel[]: 0.12
+
+	powered_axle[0]: false
+	powered_axle[1]: true
+	powered_axle[2]: false
+
+	steerable_axle[0]: true
+	steerable_axle[1]: false
+	steerable_axle[2]: true
+
+	kerb_weight[0]: 6200
+	kerb_weight[1]: 5400
+	kerb_weight[2]: 3100
+}
+}
