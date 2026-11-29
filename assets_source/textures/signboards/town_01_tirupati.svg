@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="384" viewBox="0 0 1024 384">
+  <rect width="1024" height="384" rx="16" fill="#0055A4" />
+  <rect x="14" y="14" width="996" height="356" rx="10" fill="none" stroke="#FFFFFF" stroke-width="8" />
+  <text x="512" y="165" font-family="Arial, sans-serif" font-weight="bold" font-size="72" text-anchor="middle" fill="#FFFFFF">తిరుపతి</text>
+  <text x="512" y="280" font-family="Arial, sans-serif" font-weight="bold" font-size="68" text-anchor="middle" fill="#FFCC00">TIRUPATI</text>
+</svg>
