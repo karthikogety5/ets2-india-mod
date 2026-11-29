@@ -1,0 +1,23 @@
+SiiNunit
+{
+localization_db : .localization
+{
+	key[]: "india"
+	val[]: "India"
+
+	key[]: "tirupati"
+	val[]: "Tirupati"
+
+	key[]: "kadapa"
+	val[]: "Kadapa"
+
+	key[]: "kurnool"
+	val[]: "Kurnool"
+
+	key[]: "hyderabad"
+	val[]: "Hyderabad"
+
+	key[]: "passengers"
+	val[]: "Bus Passengers"
+}
+}
